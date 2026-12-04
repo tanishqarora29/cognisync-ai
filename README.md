@@ -118,7 +118,6 @@ TEAM_SETUP_GUIDE.md
 
 ```bash
 git clone <your-repository-url>
-cd ArtPark_team_monikabhati2005
 npm install
 ```
 
@@ -203,9 +202,3 @@ Returns:
 
 - three multiple-choice questions for a quick skill check
 
-## Notes
-
-- the course catalog is local and fixed for grounding
-- unmatched requirements are intentionally surfaced instead of auto-filled
-- sample scenarios are available in [`src/lib/demo-scenarios.ts`](src/lib/demo-scenarios.ts)
-- a non-technical setup walkthrough is available in [`TEAM_SETUP_GUIDE.md`](TEAM_SETUP_GUIDE.md)
